@@ -1,4 +1,4 @@
-# --- Bitrix system ---
+# Bitrix кеш и временные файлы
 /bitrix/cache/
 /bitrix/managed_cache/
 /bitrix/stack_cache/
@@ -6,34 +6,31 @@
 /bitrix/html_pages/
 /bitrix/tmp/
 
+# Upload временные данные
 /upload/tmp/
 /upload/resize_cache/
 /upload/*.log
 
-# Лог-файлы
-*.log
-
-# --- Конфиги с доступами ---
+# Конфиги с паролями (не храним в git)
 /bitrix/php_interface/dbconn.php
 /bitrix/.settings.php
-/.env
 
-# --- Composer / node ---
-vendor/
-node_modules/
+# Composer / node
+/vendor/
+/node_modules/
 
-# --- IDE / system ---
+# IDE / системные
 .idea/
 .vscode/
 .DS_Store
 Thumbs.db
 
-# --- Backups ---
+# Бэкапы
 /backups/
 /dump/
 /*.sql
 /*.tar.gz
 /*.zip
 
-# --- Local environment ---
-/docker/php/00-timezone.ini
+# Логи
+*.log
