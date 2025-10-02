@@ -1,0 +1,39 @@
+# --- Bitrix system ---
+/bitrix/cache/
+/bitrix/managed_cache/
+/bitrix/stack_cache/
+/bitrix/updates/
+/bitrix/html_pages/
+/bitrix/tmp/
+
+/upload/tmp/
+/upload/resize_cache/
+/upload/*.log
+
+# Лог-файлы
+*.log
+
+# --- Конфиги с доступами ---
+/bitrix/php_interface/dbconn.php
+/bitrix/.settings.php
+/.env
+
+# --- Composer / node ---
+vendor/
+node_modules/
+
+# --- IDE / system ---
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+
+# --- Backups ---
+/backups/
+/dump/
+/*.sql
+/*.tar.gz
+/*.zip
+
+# --- Local environment ---
+/docker/php/00-timezone.ini
